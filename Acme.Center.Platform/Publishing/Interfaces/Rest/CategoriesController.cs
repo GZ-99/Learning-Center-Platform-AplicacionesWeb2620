@@ -30,8 +30,8 @@ public class CategoriesController(
     private readonly ProblemDetailsFactory _problemDetailsFactory = problemDetailsFactory;
 
     [HttpGet("{categoryId:int}")]
-    [EndpointSummary("Get all categories")]
-    [EndpointDescription("Get all categories")]
+    [EndpointSummary("Get category by its id")]
+    [EndpointDescription("Get category by its id")]
     [ProducesResponseType(typeof(CategoryResource), StatusCodes.Status200OK)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<IActionResult> GetCategoryById(int categoryId, CancellationToken cancellationToken)
